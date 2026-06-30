@@ -3,8 +3,10 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import './App.css'
+import { Routes, Route, Link } from 'react-router-dom'
+import Contact from './Contact'
 
-function App() {
+function Home() {
   const [count, setCount] = useState(0)
 
   return (
@@ -115,6 +117,21 @@ function App() {
 
       <div className="ticks"></div>
       <section id="spacer"></section>
+    </>
+  )
+}
+
+function App() {
+  return (
+    <>
+      <nav style={{ padding: '1rem', display: 'flex', gap: '1rem', justifyContent: 'center' }}>
+        <Link to="/">Home</Link>
+        <Link to="/contact">Contact Us</Link>
+      </nav>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/contact" element={<Contact />} />
+      </Routes>
     </>
   )
 }
