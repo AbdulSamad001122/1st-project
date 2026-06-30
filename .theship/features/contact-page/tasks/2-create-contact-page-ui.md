@@ -1,6 +1,6 @@
 # Task: Create contact page UI
 **ID**: cmr0b74dl000604l5gto11yyy
-**Status**: TODO
+**Status**: DONE
 
 ## Description
 Add a standalone page at /contact that renders a form with only 'name' and 'email' input fields and a submit button.

@@ -1,6 +1,6 @@
 # Task: Implement backend API endpoint
 **ID**: cmr0b747j000504l58bqjxw1m
-**Status**: TODO
+**Status**: DONE
 
 ## Description
 Create a POST /api/contact route that receives name and email, returns a JSON response {status: 'success'} with HTTP 200, and does not store or log any data.
