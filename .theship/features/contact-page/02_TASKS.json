@@ -1,0 +1,30 @@
+[
+  {
+    "index": 1,
+    "id": "cmr0b747j000504l58bqjxw1m",
+    "title": "Implement backend API endpoint",
+    "description": "Create a POST /api/contact route that receives name and email, returns a JSON response {status: 'success'} with HTTP 200, and does not store or log any data.",
+    "status": "todo"
+  },
+  {
+    "index": 2,
+    "id": "cmr0b74dl000604l5gto11yyy",
+    "title": "Create contact page UI",
+    "description": "Add a standalone page at /contact that renders a form with only 'name' and 'email' input fields and a submit button.",
+    "status": "todo"
+  },
+  {
+    "index": 3,
+    "id": "cmr0b74jm000704l5n0h7df9d",
+    "title": "Wire form submission to API",
+    "description": "Configure the form to send a POST request to /api/contact on submission and handle the JSON response, showing any UI feedback if needed.",
+    "status": "todo"
+  },
+  {
+    "index": 4,
+    "id": "cmr0b74pm000804l5ysldjgyo",
+    "title": "Validate no persistence or logging",
+    "description": "Ensure the implementation does not write to a database, file, or log system, and confirms the success response only includes {status: 'success'} with a 200 status.",
+    "status": "todo"
+  }
+]
